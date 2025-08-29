@@ -1,0 +1,47 @@
+#container{
+border: solid 5px rgb(55, 70, 30);
+width: 815px;
+}
+header{
+    width: 800px;
+    height: 150px;
+    background-color: darkolivegreen;
+    border-radius: 10px;
+}
+nav{
+width: 800px;
+height: 100px;
+background-color: darkolivegreen;
+border-radius: 10px;
+}
+main{
+    border: solid 5px yellow;
+}
+section{
+    width: 800px;
+    height: 100px;
+    background-color: green;
+    border: solid 3px rgb(42, 59, 13);
+}
+article{
+    width: 800px;
+    height: 100px;
+    background-color: green;
+    border: solid 3px rgb(42, 59, 13);
+}
+aside{
+    width: 800px;
+    height: 100px;
+    background-color: green;
+    border: solid 3px rgb(42, 59, 13);
+}
+footer{
+    width: 800px;
+    height: 100px;
+    background-color: darkolivegreen;
+}
+.caixa{
+    border: solid 1px red;
+    width: 390px;
+    background-color: gray;
+}
